@@ -1,5 +1,20 @@
 # Laravel Agent Instructions
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel)](https://laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-8.4+-777BB4?logo=php)](https://www.php.net)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Stars](https://img.shields.io/github/stars/narimanmuhsin/laravel-agent-instructions?style=flat&logo=github)](https://github.com/narimanmuhsin/laravel-agent-instructions/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/narimanmuhsin/laravel-agent-instructions)](https://github.com/narimanmuhsin/laravel-agent-instructions/commits/main)
+[![Discussions](https://img.shields.io/github/discussions/narimanmuhsin/laravel-agent-instructions)](https://github.com/narimanmuhsin/laravel-agent-instructions/discussions)
+
+**Agents supported:**
+[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=anthropic&logoColor=white)](https://www.claude.com/product/claude-code)
+[![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-24292F?logo=github&logoColor=white)](https://github.com/features/copilot)
+[![Cursor](https://img.shields.io/badge/Cursor-000?logo=cursor&logoColor=white)](https://cursor.sh)
+[![Windsurf](https://img.shields.io/badge/Windsurf-09B6A2?logoColor=white)](https://codeium.com/windsurf)
+[![Aider](https://img.shields.io/badge/Aider-14B8A6)](https://aider.chat)
+
 Production-grade coding standards for **Laravel 13 + PHP 8.4+**, written as instructions for AI coding agents (Claude Code, GitHub Copilot, Cursor, Windsurf, Aider, etc.).
 
 The goal: give any agent enough context to produce code that is readable, reusable, secure, well-typed, and consistent — without re-explaining conventions in every prompt.
@@ -20,7 +35,8 @@ The split keeps the always-loaded context small while letting agents pull in dee
 Point your agent at `agent-instructions.md` as the primary context. It tells the agent which sub-doc to load for any given task.
 
 **Claude Code** — copy `agent-instructions.md` into your project's `CLAUDE.md`, or reference it directly:
-```
+
+```text
 @agent-instructions.md
 ```
 
@@ -35,7 +51,7 @@ Point your agent at `agent-instructions.md` as the primary context. It tells the
 ## File map
 
 | Topic | File |
-|---|---|
+| --- | --- |
 | Architecture (Action / Service / Job / Observer) | [`architecture.md`](docs/agent-conventions/architecture.md) |
 | Naming conventions | [`naming.md`](docs/agent-conventions/naming.md) |
 | PHP types, SRP methods, exceptions | [`php-and-types.md`](docs/agent-conventions/php-and-types.md) |
